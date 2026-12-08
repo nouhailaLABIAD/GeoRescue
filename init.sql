@@ -1,0 +1,4 @@
+-- Compatibilité historique uniquement.
+-- La source canonique du schéma est migrations/001_init.sql puis
+-- migrations/002_georescue_corrections.sql, appliquées automatiquement par dbmate.
+-- Ne pas monter ni exécuter ce fichier comme docker-entrypoint-initdb.d/init.sql.
